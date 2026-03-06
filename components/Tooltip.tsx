@@ -13,27 +13,11 @@ export default function Tooltip({ tooltip }: TooltipProps) {
 
   return (
     <div
-      style={{
-        ...styles.tooltip,
-        left: tooltip.x + 14,
-        top: tooltip.y + 14,
-      }}
+      className="fixed bg-[#ffffc0] border border-black text-black [font-family:var(--retro-font)] text-[15px] py-0.5 px-1.5 pointer-events-none z-500 shadow-[2px_2px_0_#404040]"
+      style={{ left: tooltip.x + 14, top: tooltip.y + 14 }}
     >
       {tooltip.text}
     </div>
   );
 }
 
-const styles: Record<string, React.CSSProperties> = {
-  tooltip: {
-    position: "fixed",
-    background: "#ffffc0",
-    border: "1px solid #000",
-    fontFamily: "var(--retro-font)",
-    fontSize: 15,
-    padding: "2px 6px",
-    pointerEvents: "none",
-    zIndex: 500,
-    boxShadow: "2px 2px 0 #404040",
-  },
-};
