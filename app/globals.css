@@ -1,8 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
 @import "tailwindcss";
 
+
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --retro-teal: #008080;
+  --retro-dark-teal: #005f5f;
+  --retro-light-gray: #c0c0c0;
+  --retro-mid-gray: #a0a0a0;
+  --retro-dark-gray: #404040;
+  --retro-white: #ffffff;
+  --retro-black: #000000;
+  --retro-highlight: #000080;
+  --retro-folder-gold: #e8c800;
+  --retro-font: 'VT323', monospace;
+  --retro-taskbar-h: 38px;
+  --retro-menubar-h: 22px;
 }
 
 @theme inline {
